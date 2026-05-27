@@ -1,0 +1,393 @@
+{
+  "navbar": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "support": "Support",
+    "user": "User",
+    "cart": "Cart"
+  },
+  "footer": {
+    "rights": "© 2026 MetroMark. All rights reserved.",
+    "studio": "Developed by Ag Studio's",
+    "about_title": "About MetroMark",
+    "about_desc": "The leading e-commerce platform in Argentina for indexing discounted products and connecting with last-mile delivery.",
+    "links_title": "Navigation",
+    "support_title": "Support",
+    "social_title": "Social Media",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms & Conditions"
+  },
+  "home": {
+    "main": {
+      "badge": "New Deals Every Hour",
+      "slogan": "The intelligent platform connecting Argentina's best discounts directly to your door.",
+      "cta_buy": "See Deals",
+      "cta_more": "Join Now",
+      "stats": {
+        "delivery_time": "15m",
+        "delivery_label": "Record delivery time in CABA",
+        "discount_value": "40%",
+        "discount_label": "Average discount on dairy this week"
+      }
+    },
+    "top": {
+      "title": "Explosive Offers",
+      "featured": "Highlights",
+      "subtitle": "We select the best prices from Argentina's leading supermarket network."
+    },
+    "welcome": "Welcome to MetroMark",
+    "who": {
+      "title": "Who are we?",
+      "subtitle": "Innovation in Argentine E-commerce",
+      "description": "MetroMark was born in 2026 with the mission to revolutionize how Argentines access the best mass consumption prices. We are the technological bridge between major supermarket chains and your home.",
+      "mission": "Our mission is to democratize access to deals, allowing every user to save time and money through an intuitive, secure, and ultra-fast platform."
+    },
+    "timeline": {
+      "title": "Our History",
+      "subtitle": "The path to the intelligent retail revolution.",
+      "items": {
+        "vision": {
+          "title": "The Vision",
+          "desc": "The idea is born to unify the Argentine market into a single intelligent platform."
+        },
+        "beta": {
+          "title": "Beta Testing",
+          "desc": "Successful tests in major CABA branches with a select group of users."
+        },
+        "launch": {
+          "title": "National Launch",
+          "desc": "MetroMark expands to all provinces of Argentina, connecting 10+ retail chains."
+        },
+        "ecosystem": {
+          "title": "Full Ecosystem",
+          "desc": "Total integration with AI Studio and ultra-fast last-mile logistics flows."
+        }
+      }
+    },
+    "events": {
+      "title": "Events",
+      "subtitle": "Unique experiences designed for our community.",
+      "exclusive": "Exclusive",
+      "details": "See Details",
+      "items": {
+        "promo": {
+          "title": "2x1 Drinks Promo",
+          "desc": "Every weekend in participating branches. Valid with all payment methods.",
+          "date": "Saturdays and Sundays",
+          "details": "Valid for selected brands of beers, soft drinks, and mineral waters. Maximum 12 units per customer. Subject to stock availability at physical branches."
+        },
+        "seniors": {
+          "title": "Seniors Discount",
+          "desc": "20% discount every Wednesday by presenting ID at checkout.",
+          "date": "Every Wednesday",
+          "details": "Exclusive for individuals over 60. Not combinable with other promotions. Valid in all sections except electronics and butchery."
+        },
+        "gala": {
+          "title": "Metro Gala Night",
+          "desc": "Exclusive opening event at the new Puerto Madero branch.",
+          "date": "May 15, 2026",
+          "details": "Exclusive entry with digital invitation for Elite Members. Includes premium tasting and live shows starting at 8:00 PM."
+        }
+      }
+    },
+    "pays": {
+      "title": "Payment Methods",
+      "subtitle": "Multiple options to make your shopping experience smooth and fully protected.",
+      "encryption": "256-bit SSL Encryption",
+      "encryption_desc": "Your data is protected under international standards.",
+      "immediate_accreditation": "Immediate Accreditation",
+      "protected_purchase": "Protected Purchase",
+      "no_extra_commissions": "No Extra Commissions",
+      "see_promotions": "See promotions",
+      "methods": {
+        "credit": {
+          "title": "Credit Cards",
+          "desc": "Visa, Mastercard, and American Express with interest-free installments at selected banks.",
+          "tags": ["3, 6, 12 Installments", "Bank Savings"],
+          "promotions": "Take advantage of up to 12 interest-free installments with Galicia, Santander, and BBVA banks. Plus, get 15% cashback on your first purchase of the month."
+        },
+        "wallet": {
+          "title": "Virtual Wallets",
+          "desc": "Pay instantly with Mercado Pago, Modo, or Ualá. 100% integrated.",
+          "tags": ["QR", "Direct Transfer"],
+          "promotions": "Paying with Mercado Pago QR gives you an extra 10% discount on own-brand products. With Modo, enjoy stackable banking promos."
+        },
+        "cash": {
+          "title": "Cash / Others",
+          "desc": "Pay in cash at any Pago Fácil or Rapipago branch nationwide.",
+          "tags": ["Collection Points", "24hr Accreditation"],
+          "promotions": "Cash payment at physical branches grants a direct 5% discount on your total ticket (not applicable to products already on sale)."
+        }
+      }
+    }
+  },
+  "catalog": {
+    "title": "Our Catalog",
+    "filter": "Filters",
+    "buy": "Buy",
+    "search": "Search products...",
+    "categories": {
+      "all": "All",
+      "pantry": "Pantry",
+      "dairy": "Dairy",
+      "beverages": "Beverages",
+      "cleaning": "Cleaning",
+      "personal_care": "Personal Care",
+      "bakery": "Bakery",
+      "meat": "Meat",
+      "produce": "Produce",
+      "frozen": "Frozen"
+    },
+    "products": {
+      "oil": "Sunflower Oil",
+      "rice": "Gallo Oro Rice",
+      "coffee": "Instant Coffee",
+      "detergent": "Ala Detergent",
+      "shampoo": "Pantene Shampoo",
+      "toilet_paper": "Toilet Paper",
+      "water": "Mineral Water",
+      "cheese": "Cheese Spread",
+      "bread": "Sliced Bread",
+      "pasta": "Spaghetti Pasta",
+      "mate": "Yerba Mate",
+      "milk": "Whole Milk",
+      "soda": "Cola Soda",
+      "laundry_soap": "Laundry Soap",
+      "mayo": "Mayonnaise",
+      "dulce_de_leche": "Caramel Spread",
+      "butter": "Butter",
+      "wine": "Malbec Wine",
+      "beef": "Beef Ribs",
+      "chicken": "Whole Chicken",
+      "tomato": "Plum Tomato",
+      "potato": "White Potato",
+      "apple": "Red Apple",
+      "banana": "Banana",
+      "ice_cream": "Ice Cream 1kg",
+      "pizza": "Frozen Pizza",
+      "yogurt": "Yogurt with Cereal",
+      "cookies": "Sweet Cookies",
+      "flour": "All-Purpose Flour",
+      "sugar": "Sugar",
+      "salt": "Fine Salt",
+      "tuna": "Tuna Chunks",
+      "ham": "Cooked Ham",
+      "bacon": "Smoked Bacon",
+      "eggs": "Eggs 30-pack",
+      "juice": "Orange Juice",
+      "beer": "Canned Beer",
+      "whiskey": "Whiskey",
+      "deodorant": "Deodorant",
+      "toothpaste": "Toothpaste",
+      "soap": "Hand Soap",
+      "bleach": "Bleach",
+      "sponge": "Sponge",
+      "napkins": "Napkins",
+      "hamburger": "Burgers x4",
+      "peas": "Canned Peas",
+      "corn": "Canned Corn",
+      "onions": "Onions",
+      "carrots": "Carrots",
+      "lettuce": "Lettuce",
+      "strawberry": "Strawberry 500g",
+      "orange": "Orange 1kg",
+      "garlic": "Garlic x3",
+      "oil_olive": "Olive Oil",
+      "honey": "Honey",
+      "tea": "Tea Bags",
+      "chocolate": "Milk Chocolate",
+      "chips": "Potato Chips",
+      "cereal": "Corn Flakes",
+      "spices": "Assorted Spices",
+      "vinegar": "Apple Vinegar",
+      "jam": "Strawberry Jam",
+      "mustard": "Mustard",
+      "ketchup": "Ketchup",
+      "yogurt_drink": "Drinkable Yogurt",
+      "cream": "Heavy Cream",
+      "ricotta": "Ricotta Cheese",
+      "energy_drink": "Energy Drink",
+      "sparkling_water": "Sparkling Water",
+      "tonic_water": "Tonic Water",
+      "softener": "Fabric Softener",
+      "glass_cleaner": "Glass Cleaner",
+      "multipurpose": "Multi-purpose Cleaner",
+      "perfume": "Men's Fragrance",
+      "lotion": "Body Lotion",
+      "razor": "Shaving Razor",
+      "mouthwash": "Mouthwash",
+      "muffins": "Vanilla Muffins",
+      "baguette": "Baguette Bread",
+      "medialunas": "Croissants x6",
+      "pork": "Pork Loin",
+      "fish": "Hake Fillet",
+      "lamb": "Patagonian Lamb",
+      "broccoli": "Broccoli",
+      "spinach": "Spinach",
+      "grapes": "Seedless Grapes",
+      "lemon": "Lemon x1kg",
+      "frozen_veggies": "Vegetable Mix",
+      "nuggets": "Chicken Nuggets"
+    }
+  },
+  "support": {
+    "title": "Help Center",
+    "chat": "Inquiries",
+    "message": "Useful Info",
+    "assistant": "Auto Assistant",
+    "history": "History",
+    "search_placeholder": "SEARCH HELP...",
+    "you": "User",
+    "bot": "MetroMark Info",
+    "input_placeholder": "",
+    "empty_chat": "No previous inquiries",
+    "error_send": "Error processing inquiry.",
+    "select_label": "Select a category",
+    "select_sublabel": "What is the issue?",
+    "info_title": "Relevant Information",
+    "labels": {
+      "billing": "Billing",
+      "delivery": "Shipping",
+      "technical": "Technical Support",
+      "product": "Products",
+      "other": "Others"
+    },
+    "subLabels": {
+      "billing": {
+        "payment_failed": "Payment Failed",
+        "refund_request": "Refund Request",
+        "invoice_issue": "Invoice Issue"
+      },
+      "delivery": {
+        "delay": "Delivery Delay",
+        "wrong_address": "Wrong Address",
+        "damaged_product": "Damaged Product"
+      },
+      "technical": {
+        "login_issue": "Login Issue",
+        "app_crash": "App Crash",
+        "bug_report": "Report a Bug"
+      },
+      "product": {
+        "stock_query": "Stock Query",
+        "price_error": "Price Error",
+        "detail_info": "Detailed Info"
+      },
+      "other": {
+        "suggestion": "Suggestion",
+        "general_query": "General Query"
+      }
+    },
+    "solutions": {
+      "billing": {
+        "payment_failed": "If your payment was rejected, check your card limit or try another payment method like Mercado Pago or direct transfer.",
+        "refund_request": "Refunds are processed within 48 to 72 business hours. They will be credited to the same payment method originally used.",
+        "invoice_issue": "You can download your invoices from the 'My Purchases' section. If the data is incorrect, check your TAX ID in the profile panel."
+      },
+      "delivery": {
+        "delay": "Couriers may have delays due to traffic or weather. If more than 30 minutes have passed since the estimated time, MetroMark will compensate you automatically.",
+        "wrong_address": "If the address is incorrect, contact the courier via the assigned logistics app (PedidosYa/Rappi) as soon as possible.",
+        "damaged_product": "If you receive a damaged product, take a photo and present it at the source branch. MetroMark guarantees an immediate exchange at no cost."
+      },
+      "technical": {
+        "login_issue": "Make sure you are using a @gmail.com email and that your password meets the security requirements (Uppercase, Number, Symbol).",
+        "app_crash": "Clear your browser cache or try accessing from an incognito window to rule out compatibility issues.",
+        "bug_report": "We appreciate your report. Our technical team reviews error logs daily to improve the stability of the Elite platform."
+      },
+      "product": {
+        "stock_query": "Stock is updated in real-time. If a product does not appear, it's because the nearest branch has no momentary availability.",
+        "price_error": "If you detect a price error, MetroMark will respect the value published in the catalog at the time of starting the transaction.",
+        "detail_info": "Each product has nutritional information and detailed origin. If you need more data, consult the official website of the product's brand."
+      },
+      "other": {
+        "suggestion": "We value your feedback. Suggestions are sent directly to the Product team for future MetroMark updates.",
+        "general_query": "For general inquiries not listed, you can visit any physical branch of the associated chains nationwide."
+      }
+    },
+    "status": {
+      "open": "Open",
+      "in-progress": "In Progress",
+      "resolved": "Resolved"
+    },
+    "ticket_id": "Ref",
+    "send_ticket": "Back to start",
+    "step": "Phase {{step}} of 2"
+  },
+  "user": {
+    "profile": "User Profile",
+    "login": "Login",
+    "register": "Create Account",
+    "gestor": "Control Panel",
+    "premium": "Elite Member",
+    "sections": {
+      "info": "Personal Data",
+      "security": "Privacy & Security",
+      "payments": "Wallet & Payments"
+    },
+    "form": {
+      "name": "Username",
+      "email": "Email Address",
+      "address": "Shipping Information",
+      "street": "ADDRESS (STREET & NUMBER)",
+      "city": "CITY / TOWN",
+      "zip": "ZIP CODE",
+      "save": "Save Changes",
+      "saving": "Processing...",
+      "current_password": "Current Password",
+      "new_password": "New Password",
+      "confirm_password": "Confirm Password",
+      "update_password": "Change Password",
+      "updating": "Updating...",
+      "add_card": "New Card",
+      "card_holder": "CARD HOLDER NAME",
+      "last_four": "LAST 4 DIGITS",
+      "expiry": "EXPIRY (MM/YY)",
+      "link_card": "Link Payment Method",
+      "linking": "Linking...",
+      "logout": "Sign Out"
+    },
+    "dialogs": {
+      "login_required": "Authentication Required",
+      "login_required_msg": "Please sign in to continue with your purchase securely.",
+      "welcome": "Welcome back!",
+      "profile_updated": "Profile Updated",
+      "profile_updated_msg": "Your preferences have been correctly synchronized.",
+      "password_updated": "Security",
+      "password_updated_msg": "Your password has been successfully modified.",
+      "card_added": "Payments",
+      "card_added_msg": "Payment method linked to your account.",
+      "confirm_delete": "Delete Card",
+      "confirm_delete_msg": "Are you sure you want to remove this payment method?",
+      "error_gmail": "For security policies, we only accept @gmail.com accounts.",
+      "error_password": "Requirements: 8+ chars, uppercase, number, and special symbol.",
+      "error_connection": "Synchronization error with the central server."
+    }
+  },
+  "purchase": {
+    "confirm_title": "Confirm Transaction",
+    "confirm_msg": "Do you confirm the purchase of {{product}} for ${{price}}?",
+    "info_incomplete": "Incomplete Profile",
+    "info_incomplete_msg": "Please complete your shipping address in the user panel.",
+    "payment_required": "Missing Payment Method",
+    "payment_required_msg": "We don't have any linked cards. Add one in your panel to continue.",
+    "searching_driver": "Assigning Courier",
+    "searching_driver_msg": "Connecting to MetroMark's logistics network...",
+    "success_title": "Operation Successful!",
+    "success_msg": "{{driver}} from {{app}} is on their way. Estimated delivery: {{time}} min."
+  },
+  "language": {
+    "change": "Language",
+    "es": "Spanish",
+    "en": "English"
+  },
+  "mode": {
+    "toggle": "Appearance"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "understood": "Got it",
+    "error": "Error"
+  }
+}

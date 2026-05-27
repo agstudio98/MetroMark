@@ -1,0 +1,20 @@
+[Unit]
+Description=MongoDB Database Server for MetroMark
+After=network.target
+
+[Service]
+User=agustin
+Group=agustin
+ExecStart=/usr/bin/mongod --config "/mnt/externo_ext4/Proyectos/Web's/React - FullStack/MetroMark/backend/mongod.conf"
+Restart=always
+# Standardizing limits for MongoDB
+LimitFSIZE=infinity
+LimitCPU=infinity
+LimitAS=infinity
+LimitNOFILE=64000
+LimitNPROC=64000
+TasksMax=infinity
+TasksAccounting=false
+
+[Install]
+WantedBy=multi-user.target

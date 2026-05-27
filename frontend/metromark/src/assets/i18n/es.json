@@ -1,0 +1,391 @@
+{
+  "navbar": {
+    "home": "Inicio",
+    "catalog": "Catálogo",
+    "support": "Soporte",
+    "user": "Usuario",
+    "cart": "Carrito"
+  },
+  "footer": {
+    "rights": "© 2026 MetroMark. Todos los derechos reservados.",
+    "studio": "Desarrollado por Ag Studio's",
+    "about_title": "Sobre MetroMark",
+    "about_desc": "La plataforma e-commerce líder en Argentina para indexar productos en promoción y conectar con envíos de última milla.",
+    "links_title": "Navegación",
+    "support_title": "Soporte",
+    "social_title": "Redes Sociales",
+    "contact": "Contacto",
+    "privacy": "Privacidad",
+    "terms": "Términos y Condiciones"
+  },
+  "home": {
+    "main": {
+      "badge": "Nuevas Ofertas Cada Hora",
+      "slogan": "La plataforma inteligente que conecta los mejores descuentos de Argentina directamente con tu puerta.",
+      "cta_buy": "Ver Ofertas",
+      "cta_more": "Unirse Ahora",
+      "stats": {
+        "delivery_time": "15m",
+        "delivery_label": "Tiempo record de entrega en CABA",
+        "discount_value": "40%",
+        "discount_label": "Descuento promedio en lácteos esta semana"
+      }
+    },
+    "top": {
+      "title": "Ofertas Explosivas",
+      "featured": "Lo más destacado",
+      "subtitle": "Seleccionamos los mejores precios de la red de supermercados líder en Argentina."
+    },
+    "welcome": "Bienvenidos a MetroMark",
+    "who": {
+      "description": "MetroMark nació en 2026 con la misión de revolucionar la forma en que los argentinos acceden a los mejores precios de consumo masivo. Somos el puente tecnológico entre las grandes cadenas de supermercados y tu hogar, integrando logística de última milla con inteligencia de mercado para que nunca pagues de más por tus productos esenciales.",
+      "mission": "Nuestra misión es democratizar el acceso a las ofertas, permitiendo que cada usuario ahorre tiempo y dinero mediante una plataforma intuitiva, segura y ultra-veloz."
+    },
+    "timeline": {
+      "title": "Nuestra Historia",
+      "subtitle": "El camino hacia la revolución del retail inteligente.",
+      "items": {
+        "vision": {
+          "title": "La Visión",
+          "desc": "Nace la idea de unificar el mercado argentino en una sola plataforma inteligente."
+        },
+        "beta": {
+          "title": "Beta Testing",
+          "desc": "Pruebas exitosas en las principales sucursales de CABA con un grupo selecto de usuarios."
+        },
+        "launch": {
+          "title": "Lanzamiento Nacional",
+          "desc": "MetroMark se expande a todas las provincias de Argentina, conectando 10+ cadenas de retail."
+        },
+        "ecosystem": {
+          "title": "Ecosistema Completo",
+          "desc": "Integración total con AI Studio y flujos de logística de última milla ultra-rápidos."
+        }
+      }
+    },
+    "events": {
+      "title": "Eventos",
+      "subtitle": "Experiencias únicas diseñadas para nuestra comunidad.",
+      "exclusive": "Exclusivos",
+      "details": "Ver Detalles",
+      "items": {
+        "promo": {
+          "title": "Promo 2x1 en Bebidas",
+          "desc": "Todos los fines de semana en sucursales adheridas. Válido con todos los medios de pago.",
+          "date": "Sábados y Domingos",
+          "details": "Válido para cervezas, gaseosas y aguas minerales de marcas seleccionadas. Máximo 12 unidades por cliente. Sujeto a disponibilidad de stock en la sucursal física."
+        },
+        "seniors": {
+          "title": "Descuento Jubilados",
+          "desc": "20% de descuento todos los miércoles presentando DNI en caja.",
+          "date": "Todos los Miércoles",
+          "details": "Exclusivo para mayores de 60 años. No acumulable con otras promociones. Válido en todos los sectores excepto electro y carnicería."
+        },
+        "gala": {
+          "title": "Noche de Gala Metro",
+          "desc": "Evento exclusivo de inauguración en la nueva sucursal de Puerto Madero.",
+          "date": "15 de Mayo, 2026",
+          "details": "Entrada exclusiva con invitación digital para Miembros Elite. Incluye degustación premium y shows en vivo desde las 20:00 hs."
+        }
+      }
+    },
+    "pays": {
+      "title": "Métodos de Pago",
+      "subtitle": "Múltiples opciones para que tu experiencia de compra sea fluida y totalmente protegida.",
+      "encryption": "Encriptación SSL 256-bit",
+      "encryption_desc": "Tus datos están protegidos bajo estándares internacionales.",
+      "immediate_accreditation": "Acreditación Inmediata",
+      "protected_purchase": "Compra Protegida",
+      "no_extra_commissions": "Sin Comisiones Extra",
+      "see_promotions": "Ver promociones",
+      "methods": {
+        "credit": {
+          "title": "Tarjetas de Crédito",
+          "desc": "Visa, Mastercard y American Express con cuotas sin interés en bancos seleccionados.",
+          "tags": ["3, 6, 12 Cuotas", "Ahorro Bancario"],
+          "promotions": "Aprovecha hasta 12 cuotas sin interés con bancos Galicia, Santander y BBVA. Además, obtén un 15% de reintegro en tu primera compra del mes."
+        },
+        "wallet": {
+          "title": "Billeteras Virtuales",
+          "desc": "Pagá de forma instantánea con Mercado Pago, Modo o Ualá. 100% integrado.",
+          "tags": ["QR", "Transferencia Directa"],
+          "promotions": "Pagando con QR de Mercado Pago tienes un 10% de descuento extra en productos de marca propia. Con Modo, disfruta de promos bancarias acumulables."
+        },
+        "cash": {
+          "title": "Efectivo / Otros",
+          "desc": "Pagá en efectivo en cualquier sucursal de Pago Fácil o Rapipago en todo el país.",
+          "tags": ["Puntos de Cobro", "Acreditación 24hs"],
+          "promotions": "El pago en efectivo en sucursales físicas otorga un 5% de descuento directo en el total de tu ticket (no aplicable a productos en oferta)."
+        }
+      }
+    }
+  },
+  "catalog": {
+    "title": "Nuestro Catálogo",
+    "filter": "Filtros",
+    "buy": "Comprar",
+    "search": "Buscar productos...",
+    "categories": {
+      "all": "Todos",
+      "pantry": "Almacén",
+      "dairy": "Lácteos",
+      "beverages": "Bebidas",
+      "cleaning": "Limpieza",
+      "personal_care": "Perfumería",
+      "bakery": "Panadería",
+      "meat": "Carnicería",
+      "produce": "Frutas y Verduras",
+      "frozen": "Congelados"
+    },
+    "products": {
+      "oil": "Aceite de Girasol",
+      "rice": "Arroz Gallo Oro",
+      "coffee": "Café Instantáneo",
+      "detergent": "Detergente Ala",
+      "shampoo": "Shampoo Pantene",
+      "toilet_paper": "Papel Higiénico",
+      "water": "Agua Mineral",
+      "cheese": "Queso Untable",
+      "bread": "Pan Lactal",
+      "pasta": "Fideos Spaghetti",
+      "mate": "Yerba Mate",
+      "milk": "Leche Entera",
+      "soda": "Gaseosa Cola",
+      "laundry_soap": "Jabón Líquido",
+      "mayo": "Mayonesa",
+      "dulce_de_leche": "Dulce de Leche",
+      "butter": "Manteca",
+      "wine": "Vino Malbec",
+      "beef": "Asado de Novillo",
+      "chicken": "Pollo Entero",
+      "tomato": "Tomate Perita",
+      "potato": "Papa Blanca",
+      "apple": "Manzana Roja",
+      "banana": "Banana",
+      "ice_cream": "Helado 1kg",
+      "pizza": "Pizza Congelada",
+      "yogurt": "Yogur con Cereales",
+      "cookies": "Galletitas Dulces",
+      "flour": "Harina 000",
+      "sugar": "Azúcar",
+      "salt": "Sal Fina",
+      "tuna": "Atún en Trozos",
+      "ham": "Jamón Cocido",
+      "bacon": "Panceta Ahumada",
+      "eggs": "Huevos Maple x30",
+      "juice": "Jugo de Naranja",
+      "beer": "Cerveza Lata",
+      "whiskey": "Whisky",
+      "deodorant": "Desodorante",
+      "toothpaste": "Pasta Dental",
+      "soap": "Jabón de Tocador",
+      "bleach": "Lavandina",
+      "sponge": "Esponja",
+      "napkins": "Servilletas",
+      "hamburger": "Hamburguesas x4",
+      "peas": "Arvejas en Lata",
+      "corn": "Choclo en Grano",
+      "onions": "Cebolla",
+      "carrots": "Zanahoria",
+      "lettuce": "Lechuga",
+      "strawberry": "Frutilla 500g",
+      "orange": "Naranja 1kg",
+      "garlic": "Ajo x3",
+      "oil_olive": "Aceite de Oliva",
+      "honey": "Miel",
+      "tea": "Té en Saquitos",
+      "chocolate": "Chocolate con Leche",
+      "chips": "Papas Fritas",
+      "cereal": "Copos de Maíz",
+      "spices": "Especias Surtidas",
+      "vinegar": "Vinagre de Manzana",
+      "jam": "Mermelada de Frutilla",
+      "mustard": "Mostaza",
+      "ketchup": "Ketchup",
+      "yogurt_drink": "Yogur Bebible",
+      "cream": "Crema de Leche",
+      "ricotta": "Queso Ricotta",
+      "energy_drink": "Bebida Energizante",
+      "sparkling_water": "Agua con Gas",
+      "tonic_water": "Agua Tónica",
+      "softener": "Suavizante para Ropa",
+      "glass_cleaner": "Limpiavidrios",
+      "multipurpose": "Limpiador Multiuso",
+      "perfume": "Fragancia Masculina",
+      "lotion": "Crema Corporal",
+      "razor": "Maquinita de Afeitar",
+      "mouthwash": "Enjuague Bucal",
+      "muffins": "Muffins de Vainilla",
+      "baguette": "Pan Baguette",
+      "medialunas": "Medialunas x6",
+      "pork": "Carré de Cerdo",
+      "fish": "Filet de Merluza",
+      "lamb": "Cordero Patagónico",
+      "broccoli": "Brócoli",
+      "spinach": "Espinaca",
+      "grapes": "Uvas Sin Semilla",
+      "lemon": "Limón x1kg",
+      "frozen_veggies": "Mix de Vegetales",
+      "nuggets": "Nuggets de Pollo"
+    }
+  },
+  "support": {
+    "title": "Centro de Ayuda",
+    "chat": "Consultas",
+    "message": "Información Útil",
+    "assistant": "Asistente Automático",
+    "history": "Historial",
+    "search_placeholder": "BUSCAR AYUDA...",
+    "you": "Usuario",
+    "bot": "MetroMark Info",
+    "input_placeholder": "",
+    "empty_chat": "No hay consultas previas",
+    "error_send": "Error al procesar consulta.",
+    "select_label": "Selecciona una categoría",
+    "select_sublabel": "¿Cuál es el inconveniente?",
+    "info_title": "Información Relevante",
+    "labels": {
+      "billing": "Facturación",
+      "delivery": "Envíos",
+      "technical": "Soporte Técnico",
+      "product": "Productos",
+      "other": "Otros"
+    },
+    "subLabels": {
+      "billing": {
+        "payment_failed": "Pago Fallido",
+        "refund_request": "Solicitud de Reembolso",
+        "invoice_issue": "Problema con Factura"
+      },
+      "delivery": {
+        "delay": "Retraso en Entrega",
+        "wrong_address": "Dirección Incorrecta",
+        "damaged_product": "Producto Dañado"
+      },
+      "technical": {
+        "login_issue": "Error de Acceso",
+        "app_crash": "Cierre Inesperado",
+        "bug_report": "Reportar un Error"
+      },
+      "product": {
+        "stock_query": "Consulta de Stock",
+        "price_error": "Error de Precio",
+        "detail_info": "Información Detallada"
+      },
+      "other": {
+        "suggestion": "Sugerencia",
+        "general_query": "Consulta General"
+      }
+    },
+    "solutions": {
+      "billing": {
+        "payment_failed": "Si tu pago fue rechazado, verifica el límite de tu tarjeta o intenta con otro medio de pago como Mercado Pago o transferencia directa.",
+        "refund_request": "Los reembolsos se procesan en un plazo de 48 a 72 horas hábiles. Se acreditarán en el mismo medio de pago utilizado originalmente.",
+        "invoice_issue": "Puedes descargar tus facturas desde la sección de 'Mis Compras'. Si los datos son incorrectos, verifica tu CUIT/CUIL en el panel de perfil."
+      },
+      "delivery": {
+        "delay": "Los repartidores pueden tener demoras por tráfico o clima. Si pasaron más de 30 minutos del tiempo estimado, MetroMark te compensará automáticamente.",
+        "wrong_address": "Si la dirección es incorrecta, contacta al repartidor mediante la app de logística asignada (PedidosYa/Rappi) lo antes posible.",
+        "damaged_product": "Si recibes un producto dañado, toma una foto y preséntala en la sucursal de origen. MetroMark garantiza el cambio inmediato sin costo."
+      },
+      "technical": {
+        "login_issue": "Asegúrate de estar usando un correo @gmail.com y que tu contraseña cumpla con los requisitos de seguridad (Mayúscula, Número, Símbolo).",
+        "app_crash": "Limpia la caché de tu navegador o intenta acceder desde una ventana de incógnito para descartar problemas de compatibilidad.",
+        "bug_report": "Agradecemos tu reporte. Nuestro equipo técnico revisa los logs de errores diariamente para mejorar la estabilidad de la plataforma Elite."
+      },
+      "product": {
+        "stock_query": "El stock se actualiza en tiempo real. Si un producto no aparece, es porque la sucursal más cercana no tiene disponibilidad momentánea.",
+        "price_error": "Si detectas un error de precio, MetroMark respetará el valor publicado en el catálogo al momento de iniciar la transacción.",
+        "detail_info": "Cada producto cuenta con información nutricional y origen detallado. Si necesitas más datos, consulta el sitio oficial de la marca del producto."
+      },
+      "other": {
+        "suggestion": "Valoramos tu feedback. Las sugerencias son enviadas directamente al equipo de Producto para futuras actualizaciones de MetroMark.",
+        "general_query": "Para consultas generales no listadas, puedes acercarte a cualquier sucursal física de las cadenas asociadas en todo el país."
+      }
+    },
+    "status": {
+      "open": "Abierto",
+      "in-progress": "En Curso",
+      "resolved": "Resuelto"
+    },
+    "ticket_id": "Ref",
+    "send_ticket": "Volver al inicio",
+    "step": "Fase {{step}} de 2"
+  },
+  "user": {
+    "profile": "Perfil de Usuario",
+    "login": "Iniciar Sesión",
+    "register": "Crear Cuenta",
+    "gestor": "Panel de Control",
+    "premium": "Miembro Elite",
+    "sections": {
+      "info": "Datos Personales",
+      "security": "Privacidad y Seguridad",
+      "payments": "Billetera y Pagos"
+    },
+    "form": {
+      "name": "Nombre de Usuario",
+      "email": "Correo Electrónico",
+      "address": "Información de Despacho",
+      "street": "DOMICILIO (CALLE Y ALTURA)",
+      "city": "LOCALIDAD",
+      "zip": "CÓDIGO POSTAL",
+      "save": "Guardar Cambios",
+      "saving": "Procesando...",
+      "current_password": "Contraseña Actual",
+      "new_password": "Nueva Contraseña",
+      "confirm_password": "Confirmar Contraseña",
+      "update_password": "Cambiar Contraseña",
+      "updating": "Actualizando...",
+      "add_card": "Nueva Tarjeta",
+      "card_holder": "TITULAR DE LA TARJETA",
+      "last_four": "ÚLTIMOS 4 DÍGITOS",
+      "expiry": "VENCIMIENTO (MM/AA)",
+      "link_card": "Vincular Medio de Pago",
+      "linking": "Vinculando...",
+      "logout": "Desconectarse"
+    },
+    "dialogs": {
+      "login_required": "Acceso Restringido",
+      "login_required_msg": "Debes iniciar sesión para procesar tus compras de forma segura.",
+      "welcome": "¡Bienvenido de nuevo!",
+      "profile_updated": "Perfil Actualizado",
+      "profile_updated_msg": "Tus preferencias han sido sincronizadas correctamente.",
+      "password_updated": "Seguridad",
+      "password_updated_msg": "Tu contraseña ha sido modificada con éxito.",
+      "card_added": "Pagos",
+      "card_added_msg": "Medio de pago vinculado a tu cuenta.",
+      "confirm_delete": "Eliminar Tarjeta",
+      "confirm_delete_msg": "¿Confirmas que deseas remover este medio de pago?",
+      "error_gmail": "Por políticas de seguridad, solo aceptamos cuentas @gmail.com.",
+      "error_password": "Requisitos: 8+ caracteres, mayúscula, número y símbolo especial.",
+      "error_connection": "Error de sincronización con el servidor central."
+    }
+  },
+  "purchase": {
+    "confirm_title": "Confirmar Transacción",
+    "confirm_msg": "¿Confirmas la compra de {{product}} por ${{price}}?",
+    "info_incomplete": "Perfil Incompleto",
+    "info_incomplete_msg": "Por favor, completa tu dirección de despacho en el panel de usuario.",
+    "payment_required": "Falta Medio de Pago",
+    "payment_required_msg": "No registramos tarjetas vinculadas. Agrega una en tu panel para continuar.",
+    "searching_driver": "Asignando Repartidor",
+    "searching_driver_msg": "Conectando con la red logística de MetroMark...",
+    "success_title": "¡Operación Exitosa!",
+    "success_msg": "{{driver}} de {{app}} está en camino. Entrega estimada: {{time}} min."
+  },
+  "language": {
+    "change": "Idioma",
+    "es": "Castellano",
+    "en": "English"
+  },
+  "mode": {
+    "toggle": "Apariencia"
+  },
+  "common": {
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "understood": "Entendido",
+    "error": "Error"
+  }
+}
