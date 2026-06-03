@@ -28,7 +28,7 @@ if (container) {
   root.render(
     <StrictMode>
       <ErrorBoundary>
-        <GoogleOAuthProvider clientId="222452005310-v7id7pfe0h5i1rlt1h896qu9v2cohvrf.apps.googleusercontent.com">
+        <GoogleOAuthProvider clientId={import.meta.env.VITE_GOOGLE_CLIENT_ID || "222452005310-v7id7pfe0h5i1rlt1h896qu9v2cohvrf.apps.googleusercontent.com"}>
           <I18nextProvider i18n={i18n}>
             <Suspense fallback={<div style={{background: '#1a1a1a', color: 'white', height: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>Iniciando...</div>}>
               <Router>
